@@ -1,4 +1,3 @@
-teoria 
 # Teoría: Cloud Financial Mgmt (FinOps)
 
 # Fundamentos FinOps
@@ -84,16 +83,16 @@ Si somos una empresa que trabaja de lunes a viernes de 9 a 18 hs sin trabajar lo
 
 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130025308.png)
 
+El ROI es el retorno de inversión, para la rentabilidad, con el plan planteado anteriormente de la automatización de apagado es un método de ahorro siéndola una operación más rentable. 
+
+# Conclusión
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130025636.png)
+
+Si logramos mantener la infraestructura acorde a lo que se invierte y se necesite, estamos bien. Pero el problema es cuando nos pasamos de  infraestructura indiscriminadamente o dejamos los servidores 24/7. 
 
 
 
-
-
-
-
-
-# 22 min
-  
 ---
 
 # Material de Clase
