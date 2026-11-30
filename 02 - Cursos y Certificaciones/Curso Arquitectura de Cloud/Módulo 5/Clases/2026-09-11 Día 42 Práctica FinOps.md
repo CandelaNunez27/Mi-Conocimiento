@@ -19,8 +19,22 @@
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130033627.png) 
 	Las creamos pero no tienen tag ni nombre que las identifique
 
-3. Crear Optimizador de costos
+4. Crear Optimizador de costos
+	Tenemos un archivo llamado lambda_apga_todo.py que contiene la lib boto3 que sirve para aws, tenemos una función lambda_handler que busca todas las ec2 activas, un if que su logica es si no es de produccion o si no tienen tags las apagara y las coloca en la lista de ec2 ha apagar, leugo otro if de que si hay elementos en esa lista pues las apaga y si no hay solo muestra un mensaje de que no hay instancias ha apagar.
 	
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130034605.png)
+	
+	Lo ejecutamos `python3 lambda_apaga_todo.py` pero sin nos falta la libreria boto3 usar `sudo pacman -S python-boto3`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130034930.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130034949.png)
+	
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130035018.png)
+	
+	Sin los tags se borraron las instancias
+	
+
+5  Eliminar todo
+	Tenemos el archivo llamado eliminar_ec2_sin_tags.py
 
 ---
 # Guía del Profesor
