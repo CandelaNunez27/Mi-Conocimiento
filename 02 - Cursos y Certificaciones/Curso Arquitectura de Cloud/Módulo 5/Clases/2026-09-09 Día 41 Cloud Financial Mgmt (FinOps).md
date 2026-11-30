@@ -51,7 +51,25 @@ Este proceso se repite constantemente para tener una mejora continua de la empre
 
 Si la empresa ve que para un mes a otro la factura subio el doble sin ninguna explicación se le hará molesto, luego iran  a consultarle al FinOps y les dirá que la factura es correcta por que se duplico la infraestructura pero la empresa ni enterada.
 
-Para ello están las etiquetas, que especifican cada uno de los costos que justifican el monto final de la factura. Contienen el monto, para qué es y quién lo solicito. 
+Para ello están las etiquetas, que especifican cada uno de los costos que justifican el monto final de la factura. Contienen el monto, para qué es y quién lo solicito. También se debe tener políticas para que no se cree infraestructura sin etiqueta.
+
+# Fundamentos Fase 2: Optimizar
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130012522.png)
+
+Usar cada modelo cuando convenga.
+- On-Demand: No tengo descuento pero tengo total flexibilidad para hacer o probar tareas cortas.
+- Savings Plans / Instancias Reservadas: podemos conseguir descuentos entre 30 a 72% con una flexibilidad de un 75% donde podemos contratar por año o mes el servicio, siendo estable. 
+- Spot (outlet de la nube):Descuentos grandes pero copa flexibilidad porque esa para nosotros para siempre. Bueno para procesos básicos o estandarizados.
+
+# Fundamento Fase 3: Operar
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130013331.png)
+
+Tener gráficos 
+
+
+
 
 
 
