@@ -66,7 +66,24 @@ Usar cada modelo cuando convenga.
 
 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130013331.png)
 
-Tener gráficos para ver las alertas tales como Budget (presupuestos automáticos) que es recibir alertas cuando se acercan o superan ciertos umbrales de presupuestos, 
+Tener gráficos para ver las alertas tales como Budget (presupuestos automáticos) que es recibir alertas cuando se acercan o superan ciertos umbrales de presupuestos, Los Cost Explorer (análisis de tendencias) para ver como venimos gráficamente cada mes del año y la detección de anomalías (IA) para ver si un dia se detecta que se gasto más de lo normal. 
+
+# Fundamento Alertado
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130024203.png)
+
+Prepararnos para el mes con determinado presupuesto mensual, tener proyectado como serían nuestros gastos (Proyectada con IA). Si vemos que tenemos algunos gastos que se estan disparando, usar un plan de acción que nos permite llegar con el presupuesto pensado para llegar a fin de mes.
+
+# Fundamento Automatizado
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130024618.png)
+
+Si somos una empresa que trabaja de lunes a viernes de 9 a 18 hs sin trabajar los sábados y domingos, y automatizamos apagados de clusters (script con Lambda)nos ahorramos horas que vendrían en la factura del mes. 
+
+# Fundamento El ROI
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130025308.png)
+
 
 
 
