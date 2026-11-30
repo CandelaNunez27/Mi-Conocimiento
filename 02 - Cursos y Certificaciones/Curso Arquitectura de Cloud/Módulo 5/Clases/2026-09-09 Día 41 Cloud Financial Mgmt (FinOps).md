@@ -24,7 +24,12 @@ La realidad: Pero por no abaratar costos no invertimos en innovar y nos quedamos
 
 Se necesita los tres ejes de ingeniería, finanzas y negocio para la velocidad, el costo y el rendimiento optimo, y en base a estos ejes poder tomar decisiones inteligentes para poder avanzar. 
 
-# 12 min
+# Fundamentos 6 principios de FinOps
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261126030032.png)
+
+1. Colaboración: 
+# 22 min
   
 ---
 
