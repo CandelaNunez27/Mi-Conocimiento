@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42.md",
+                "file": "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-09-11 Día 42"
+              "title": "2026-09-11 Día 42 Práctica FinOps"
             }
           }
         ]
@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "2c47654ff3f8d557",
@@ -230,7 +229,9 @@
   },
   "active": "a465d003b86801f6",
   "lastOpenFiles": [
+    "04 - Otros/Imagenes/Pasted image 20261130032307.png",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-09 Día 41 Cloud Financial Mgmt (FinOps).md",
+    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
     "04 - Otros/Imagenes/Pasted image 20261130025636.png",
     "04 - Otros/Imagenes/Pasted image 20261130025308.png",
     "04 - Otros/Imagenes/Pasted image 20261130024618.png",
@@ -241,7 +242,6 @@
     "04 - Otros/Imagenes/Pasted image 20261130011158.png",
     "04 - Otros/Imagenes/Pasted image 20261126030032.png",
     "04 - Otros/Imagenes/Pasted image 20261126024929.png",
-    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-09-04 Día 40 Seguridad en Capas.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-09-02 Día 39 Seguridad en Capas.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-08-28 Día 38 Práctica Encriptación.md",
