@@ -1,5 +1,5 @@
 # Práctica: FinOps
-### Preparación Entorno 1 (mala práctica)
+### Entorno 1 (mala práctica)
 
 1. AWS:
 	Antes que nada verificamos si tenemos conectada nuestra cuenta aws a la terminal con `aws sts get-caller-identity`, `aws configure get region`
@@ -33,8 +33,32 @@
 	Sin los tags se borraron las instancias
 	
 
-5  Eliminar todo
-	Tenemos el archivo llamado eliminar_ec2_sin_tags.py
+5.  Eliminar todo
+	Tenemos el archivo llamado eliminar_ec2_sin_tags.py que tiene la misma lib boto3, una función llamada eliminar_instancias_sin_tags donde busca las ec2 activas o detenidas, un if que su logica es que si no tiene la etiqueta "CentroDeCostos" se les agrega a la lista para eliminar, y luego las elimina
+	
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130035753.png)
+	
+	Ejecutamos con `python3 eliminar_ec2_sin_tags.py`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130035941.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130040001.png)
+	
+	
+
+### Entorno 2 (Buenas prácticas)
+
+1. SCP:
+	Creamos la organización `aws organizations create-organization`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130040553.png)
+	 
+	 y le habilitamos la politica SERVICE_CONTROL_POLICY 
+	 ```
+	 aws organizations enable-policy-type \
+        --root-id $(aws organizations list-roots --query "Roots[0].Id" --output text) \
+        --policy-type SERVICE_CONTROL_POLICY
+	 ```
+	 
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130040758.png)
+	 
 
 ---
 # Guía del Profesor
