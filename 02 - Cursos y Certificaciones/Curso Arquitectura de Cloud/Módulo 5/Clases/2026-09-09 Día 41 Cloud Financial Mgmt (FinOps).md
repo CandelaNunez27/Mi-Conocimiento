@@ -66,7 +66,7 @@ Usar cada modelo cuando convenga.
 
 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130013331.png)
 
-Tener gráficos 
+Tener gráficos para ver las alertas 
 
 
 
