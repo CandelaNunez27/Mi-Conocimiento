@@ -28,7 +28,15 @@ Se necesita los tres ejes de ingeniería, finanzas y negocio para la velocidad, 
 
 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261126030032.png)
 
-1. Colaboración: 
+1. Colaboración: con el equipo de IT, administración y financias
+2. Propiedad del gasto: 
+3. Equipo centralizado: tener a alguien que busque las mejores ofertas, descuentos o tener contacto con los proveedores para negociar.
+4. Reportes en tiempo real: reportes de cuanto consume los recursos para hacer ajustes en ellos según el precio.
+5. Decisiones por valor empresarial: Analizar realmente la rentabilidad global.
+6. Aprovechamiento de modelos de costos: Expl
+   
+   
+   
 # 22 min
   
 ---
