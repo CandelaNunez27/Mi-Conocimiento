@@ -66,7 +66,7 @@ Usar cada modelo cuando convenga.
 
 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130013331.png)
 
-Tener gráficos para ver las alertas 
+Tener gráficos para ver las alertas tales como Budget (presupuestos automáticos) que es recibir alertas cuando se acercan o superan ciertos umbrales de presupuestos, 
 
 
 
