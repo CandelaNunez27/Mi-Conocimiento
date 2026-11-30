@@ -33,10 +33,30 @@ Se necesita los tres ejes de ingeniería, finanzas y negocio para la velocidad, 
 3. Equipo centralizado: tener a alguien que busque las mejores ofertas, descuentos o tener contacto con los proveedores para negociar.
 4. Reportes en tiempo real: reportes de cuanto consume los recursos para hacer ajustes en ellos según el precio.
 5. Decisiones por valor empresarial: Analizar realmente la rentabilidad global.
-6. Aprovechamiento de modelos de costos: Expl
+6. Aprovechamiento de modelos de costos: Poder explorar distintas opciones según el precio.
    
-   
-   
+# Fundamentos Iterar FinOps
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130011158.png)
+
+1. Informar: son informe y comunicar lo bueno y lo malo a la empresa.
+2. Optimizar: Identificar recursos que se puedan recortar o mejorar para que valga el precio.
+3. Operar: es probar lo que se trato de optimizar, se busca la automatización de estas pruebas.
+
+Este proceso se repite constantemente para tener una mejora continua de la empresa.
+
+# Fundamentos Fase 1: Informar
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130011826.png)
+
+Si la empresa ve que para un mes a otro la factura subio el doble sin ninguna explicación se le hará molesto, luego iran  a consultarle al FinOps y les dirá que la factura es correcta por que se duplico la infraestructura pero la empresa ni enterada.
+
+Para ello están las etiquetas, que especifican cada uno de los costos que justifican el monto final de la factura. Contienen el monto, para qué es y quién lo solicito. 
+
+
+
+
+
 # 22 min
   
 ---
