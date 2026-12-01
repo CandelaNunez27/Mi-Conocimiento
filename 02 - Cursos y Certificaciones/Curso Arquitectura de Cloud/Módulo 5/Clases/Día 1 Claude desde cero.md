@@ -74,5 +74,36 @@ Estandarización de procesos: tener identidad, si no tienes identidad se nota cu
 
 3. skills: estandar visual, informes recurrentes, paso a paso del equipo.
 
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130224312.png)
+
+diferente a proyecto.
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130224349.png)
+
+nos vamos al claude, en el proyecto agregamos en el chat un manual de identidad con un pront para que cree la skill. y le damos  a guardar.
+
+volvemos al otro chat del flyer y en el chat colocamos /identidad-luma para que rehaga el flyer. Tambien hacemos lo mismo para el powerpoint de antes y si se pueden hacer tareas simultaneas de distintos chat
+
+# Practica 4
+
+4. Conectores: gmail, google drive, agenda y otros
+
+en claude nos vamos a plugins > conectores > buscamos 
+
+volvemos al proyecto y le pedimos que las tareas del docx envie a un correo por el contenido de cuerpo. nos permite no tener que salir de la ia para mandar un mail. revisamos si se envio en nuestro correo.
+
+# Practica 5
+
+5. artefactos: dashboards, calculadoras, páginas
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130225318.png)
+
+Nos vamos a claude y volvemos al proyecto, le pedimos en el chat que cree un dashboard interactivo sobre la situación de los clientes.
+
+
+
+
+
+
+
 
 
