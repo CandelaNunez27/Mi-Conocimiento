@@ -99,11 +99,18 @@ volvemos al proyecto y le pedimos que las tareas del docx envie a un correo por 
 
 Nos vamos a claude y volvemos al proyecto, le pedimos en el chat que cree un dashboard interactivo sobre la situación de los clientes.
 
+# Practica 6
+
+6. Plugins: en powerpoint, en el navegador, en tu área.
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130225905.png)
+
+en plugin en el navegador abrimos el google maps y le indicamos que busque los hoteles. y nos da un excel.
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130230018.png)
+
+![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130230041.png)
 
 
-
-
-
-
-
+Frase del dia: voy a poner a la ia a trabajar por mí
 
