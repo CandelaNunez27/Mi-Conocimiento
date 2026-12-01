@@ -54,4 +54,25 @@ luego creea un flayer de comunicacion interna sobre la cultura de la empresa.
 buena practica es tema diferrente conversaciones nuevas, así no se nos pierde la IA.
 
 Ejemplo 2:
-participar en una reunión virtual, muchas herramientas ya tienen implementado la transcripción. pero si tenemos una reuinion importante la gtrabamos con el s
+participar en una reunión virtual, muchas herramientas ya tienen implementado la transcripción. pero si tenemos una reuinion importante la gtrabamos con el celular y la transcripcion se la mandamos a un claude para que genera un informe y se puede automatizar este proceso.
+
+# Practica 2
+
+hacer que claude entienda nuestra empresa, para no tener que repetir siempre el contexto para ello estan los protectos. 
+
+2. Proyectos: contextos de la empresa, conversaciones en un mismo lugar, equipo alineado, (esta en la versión gratuita)
+
+se puede crear un proyecto, se puede un apartado que se llama Contexto donde subimos los archivos, tambien ajustes de proyecto > en el apartado memoria se puede colocar el contexto para que lo recuerde.
+
+Le cargamos el manual de cultura de luma y resultado de 2026.
+
+luego le podemos hacer preguntas que se basaran el las fuentes. le enviamos en el chat la transcripcion con el pront detallado, que hará un documento de las ideas que se hablaron en la reunión.
+
+# Practica 3
+
+Estandarización de procesos: tener identidad, si no tienes identidad se nota cuando usan ia, y su identidad es ia.
+
+3. skills: estandar visual, informes recurrentes, paso a paso del equipo.
+
+
+
