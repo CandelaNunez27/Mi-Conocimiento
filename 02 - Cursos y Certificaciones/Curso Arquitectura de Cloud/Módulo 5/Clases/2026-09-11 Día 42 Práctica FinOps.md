@@ -59,6 +59,9 @@
 	 
 	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261130040758.png)
 	 
+	 Se me acabo la cuenta de aws
+	 # 43 min
+	 
 
 ---
 # Guía del Profesor
