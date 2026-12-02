@@ -40,8 +40,27 @@ claude > programadas > se puede pedir que busque alquileres en mi zona que actua
 ejemplo creamos un primer sitio claude code
 
 en claude en code > elegimos carpeta donde sera donde trabajaremos > eligimos modelo > "crea el sitio de una cafeteria con informacion generica. usa imagenes de internet"
-
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201222546.png)
 # practica 4
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201221646.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201221804.png)
+
+en claude en code > elegimos carpeta donde sera donde trabajaremos > eligimos modelo > "lee el archivo koda.md que habla de mi empresa y crea un sxitio de una sola pagina para kira. cuando termines abrelo en el navegado" 
+
+una buena practica es unar texto en mardbrond para que no entienda mejor la ia
+
+ahora agregamos la identidad de la empresa para que corriga el sitio
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201222512.png)
+
+ahora que quiero recibir solicitudes de presupuesto a traves del sitio web, agregamos ese boton que haga un formulario.
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201222723.png)
+
+Ahora agregamos el botón de whatsapp
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201222923.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201222935.png)
+
+luego se podria crear una base de datos y muchas más posibilidades
 
