@@ -27,16 +27,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/Día 1 Claude desde cero.md",
+                "file": "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 1 Claude desde cero.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "Día 1 Claude desde cero"
             }
+          },
+          {
+            "id": "1b7fb5e44dda3d4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 2 cowork a claude code.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Día 2 cowork a claude code"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -243,10 +257,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e9d4c4a6daaca099",
+  "active": "1b7fb5e44dda3d4c",
   "lastOpenFiles": [
+    "04 - Otros/Imagenes/Pasted image 20261201214628.png",
+    "04 - Otros/Imagenes/Pasted image 20261201214439.png",
+    "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 1 Claude desde cero.md",
+    "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 2 cowork a claude code.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
-    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/Día 1 Claude desde cero.md",
     "04 - Otros/Imagenes/Pasted image 20261130230041.png",
     "04 - Otros/Imagenes/Pasted image 20261130230018.png",
     "04 - Otros/Imagenes/Pasted image 20261130225905.png",
@@ -256,7 +273,6 @@
     "04 - Otros/Imagenes/Pasted image 20261130221916.png",
     "04 - Otros/Imagenes/Pasted image 20261130221746.png",
     "04 - Otros/Imagenes/Pasted image 20261130221010.png",
-    "04 - Otros/Imagenes/Pasted image 20261130220626.png",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-09 Día 41 Cloud Financial Mgmt (FinOps).md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-09-04 Día 40 Seguridad en Capas.md",
@@ -280,7 +296,6 @@
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-18 Día 44.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-16 Día 43.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 3/TP Obligatorio/TP 2 Módulo 2 y 3.md",
-    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/Sin título.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5",
     "02 - Cursos y Certificaciones/Curso Cisco Conceptos básicos de redes/Examen Final",
