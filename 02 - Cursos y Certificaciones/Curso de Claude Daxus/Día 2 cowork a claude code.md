@@ -64,3 +64,15 @@ Ahora agregamos el botón de whatsapp
 
 luego se podria crear una base de datos y muchas más posibilidades
 
+# practica 5
+
+ejemplo una pagina web donde se vende ropa se puede mandar una foto de nosotros y que se lo pueda probar. o una tienda de decoración donde mandamos una foto de nuestro cuarto para que se pueda ver como queda
+
+ejemplo una pagina web de una inmubiliaria donde pide usuario y contraseña, y que permita editar las casas en venta y un buen catalogo
+
+Un chatbot que conteste para los clientes, claude se conecta a whatsapp. 
+
+# practica 6
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201224025.png)
+
