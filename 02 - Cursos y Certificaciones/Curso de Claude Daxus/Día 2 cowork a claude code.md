@@ -76,4 +76,4 @@ Un chatbot que conteste para los clientes, claude se conecta a whatsapp.
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261201224025.png)
 
-frase del día: 
+frase del día: yo quiero ser expert en inteligencia artificial
