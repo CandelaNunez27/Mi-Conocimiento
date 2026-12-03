@@ -127,7 +127,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "2c47654ff3f8d557",
@@ -258,6 +259,12 @@
   },
   "active": "9d551a6294b0863d",
   "lastOpenFiles": [
+    "04 - Otros/Imagenes/Pasted image 20261202221558.png",
+    "04 - Otros/Imagenes/Pasted image 20261202221540.png",
+    "04 - Otros/Imagenes/Pasted image 20261202221524.png",
+    "04 - Otros/Imagenes/Pasted image 20261202221507.png",
+    "04 - Otros/Imagenes/Pasted image 20261202221358.png",
+    "04 - Otros/Imagenes/Pasted image 20261202221005.png",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 2 cowork a claude code.md",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 3 Claude proyecto.md",
     "04 - Otros/Imagenes/Pasted image 20261201224025.png",
@@ -265,13 +272,8 @@
     "04 - Otros/Imagenes/Pasted image 20261201222923.png",
     "04 - Otros/Imagenes/Pasted image 20261201222723.png",
     "04 - Otros/Imagenes/Pasted image 20261201222546.png",
-    "04 - Otros/Imagenes/Pasted image 20261201222512.png",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 1 Claude desde cero.md",
     "04 - Otros/Tutorial.md",
-    "04 - Otros/Imagenes/Pasted image 20261201221804.png",
-    "04 - Otros/Imagenes/Pasted image 20261201221646.png",
-    "04 - Otros/Imagenes/Pasted image 20261201221023.png",
-    "04 - Otros/Imagenes/Pasted image 20261201220943.png",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-09 Día 41 Cloud Financial Mgmt (FinOps).md",
@@ -294,7 +296,6 @@
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-30 Día 47.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-23 Día 45.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-18 Día 44.md",
-    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-16 Día 43.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5",
     "02 - Cursos y Certificaciones/Curso Cisco Conceptos básicos de redes/Examen Final",
