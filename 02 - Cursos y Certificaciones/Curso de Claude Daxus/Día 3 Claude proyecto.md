@@ -15,6 +15,15 @@ dividimos cada etapa en sub pasos
 
 # Practica
 
-nos vamos a claude code > carpeta de la empresa > le ponemos el pront para entender el excel
+1. nos vamos a claude code > carpeta de la empresa > le ponemos el pront para entender el excel
+2. Crea un sistema para que los datos sean visuales
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202222421.png)
+   
+3. desarrollar un poco mas, le pedimos que cada persona se le endique el estado de sus vacaciones y que paso con los que no se tomaron vacaciones
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202222547.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202222615.png)
 
+4. ahora le pedimos que si modificamos desde el sistema se modifique el excel sin tener que abrir el excel.
+5. porque la gente se esta yendo de la empresa? la ia analiza
+6. ese analisis en graficos visuales
 
