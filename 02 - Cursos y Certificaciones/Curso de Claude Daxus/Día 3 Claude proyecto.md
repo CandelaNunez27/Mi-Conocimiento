@@ -38,3 +38,16 @@ dividimos cada etapa en sub pasos
 
 Para que no se pierda creamos el .md para que no sé olvide y no se pìerda
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224503.png)
+
+9. inicio de seción, y luego agrege lo modificado a claude.md
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202225350.png)
+   
+10. mejorar experiencia de usuario y presentacion visual. Le decimos que use identidad-visual.md
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202225832.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202225945.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202230113.png)
+
+más adelante puede ser más robusto, podemos que el sistema tenga su propia ia entrenada. interconectarla con correo para que el informe se mande por correo directamente. 
+
