@@ -25,5 +25,16 @@ dividimos cada etapa en sub pasos
 
 4. ahora le pedimos que si modificamos desde el sistema se modifique el excel sin tener que abrir el excel.
 5. porque la gente se esta yendo de la empresa? la ia analiza
-6. ese analisis en graficos visuales
+6. ese analisis en graficos visuales, se agrega al sistema
+7. creamos una ventana que sea "y si?" planes de acción
+8. Crear una vista y reglas así no se mezclan las áreas. crear una pestaña que cree informes segun el jefe de area y que permita descargar pdf. Tambien que cree un archivo claude.md 
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224728.png)
+# ventana de contexto
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224247.png)
 
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224316.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224411.png)
+
+Para que no se pierda creamos el .md para que no sé olvide y no se pìerda
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261202224503.png)
