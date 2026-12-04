@@ -28,3 +28,31 @@ proyecto 2: Automatizaciones con chatbot
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203225520.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203225622.png)
+
+proyecto 3: edición de video
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230043.png)
+
+en claude se sube un video para que lo edite
+
+proyecto 4: sistemas a la medida
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230327.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230417.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230511.png)
+
+# Paso 2
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230617.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230644.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230732.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230745.png)
+
+Si ya tenemos el chat bot de la clinica, con claude en chrome podemos decirle que busque las clinicas en google maps
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230924.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231010.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231053.png)
