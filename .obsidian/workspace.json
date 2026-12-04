@@ -141,8 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "2c47654ff3f8d557",
@@ -271,8 +270,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d7d07110a91e477f",
+  "active": "e6bb5d90017c09e9",
   "lastOpenFiles": [
+    "Sin nombre",
     "04 - Otros/Imagenes/Pasted image 20261203231830.png",
     "04 - Otros/Imagenes/Pasted image 20261203231749.png",
     "04 - Otros/Imagenes/Pasted image 20261203231718.png",
@@ -283,7 +283,6 @@
     "04 - Otros/Imagenes/Pasted image 20261203231010.png",
     "04 - Otros/Imagenes/Pasted image 20261203230924.png",
     "04 - Otros/Imagenes/Pasted image 20261203230745.png",
-    "04 - Otros/Imagenes/Pasted image 20261203230732.png",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 3 Claude proyecto.md",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 4 3 pasos anar ingresos con ia.md",
     "02 - Cursos y Certificaciones/Curso de Claude Daxus/Día 2 cowork a claude code.md",
