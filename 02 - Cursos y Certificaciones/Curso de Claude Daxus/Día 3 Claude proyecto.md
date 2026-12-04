@@ -51,3 +51,4 @@ Para que no se pierda creamos el .md para que no sé olvide y no se pìerda
 
 más adelante puede ser más robusto, podemos que el sistema tenga su propia ia entrenada. interconectarla con correo para que el informe se mande por correo directamente. 
 
+frase: quiero ser el profesional del futuro con IA
