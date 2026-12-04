@@ -1,0 +1,1 @@
+Objetivo: Entorno completo de estudio para organizar materiales de estudio, apuntes, planificaciones de estudio, calendario de examenes, y demás herramientas que hagan un entorno completo y personalizado para el estudio. Todo en uno.

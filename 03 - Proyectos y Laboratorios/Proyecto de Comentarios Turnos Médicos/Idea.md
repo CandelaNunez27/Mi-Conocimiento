@@ -1,0 +1,1 @@
+Objetivo: tener las notas/comentarios de cada medico para la hora de dar turnos y no tener que memorizar facilitando para el personal de recepción. Notas como un estudio debe venir en ayunas. Cada medico tiene sus comentarios personalizados.
