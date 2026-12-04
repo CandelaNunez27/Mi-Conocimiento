@@ -56,3 +56,19 @@ Si ya tenemos el chat bot de la clinica, con claude en chrome podemos decirle qu
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203230924.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231010.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231053.png)
+
+# paso 3
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231514.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231548.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231700.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231718.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231749.png)
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261203231830.png)
+
+frase del día: Todo es fácil con una buena dirección
