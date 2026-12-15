@@ -7,3 +7,36 @@
     - **Virtualización de CPU:** Ve a `OC` > `CPU Features` y habilita *Intel Virtualization Tech (VT-x)* y *Intel VT-d* (esto permite pasar hardware directo a las VMs en el futuro).
     - **Modo de arranque:** Ve a `Settings` > `Boot` y asegúrate de que esté en *UEFI* (no Legacy).
     - **Recuperación ante cortes de luz:** Ve a `Settings` > `Advanced` > `Power Management Setup` y cambia *Restore after AC Power Loss_* a *Power On* (así, si se corta la luz en tu casa, el servidor vuelve a encenderse solo cuando regresa).
+
+### Fase 2: Descarga y Creación del USB Booteable
+
+1. Descarga la ISO oficial de *Proxmox VE* (la última versión estable disponible en https://proxmox.com/en/downloads.
+2. Descarga *Rufus* (en Windows) o *BalenaEtcher* (en Windows/Linux/Mac).
+3. Conecta un pendrive de al menos 4 GB y graba la ISO. _(Nota: Si usas Rufus en Windows, cuando te pregunte el modo de escritura, selecciona **Modo imagen DD** —es fundamental para que el instalador de Proxmox no dé error de montaje)._
+
+### Fase 3: Instalación de Proxmox en el WD Blue de 1 TB
+
+Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el menú de arranque de MSI y elegir el USB.
+
+1. Selecciona **Install Proxmox VE (Graphical)**.
+    
+2. **Target Harddisk (Paso crítico):**
+    
+    - Selecciona tu **WD Blue de 1 TB** (`WDC WD10EZEX...`).
+        
+    - Haz clic en **Options** (al lado del selector de disco). Como tienes un solo disco y 12 GB de RAM, asegúrate de que el sistema de archivos sea **ext4** (LVM). _(No elijas ZFS aquí, ya que ZFS consumiría demasiada RAM sin tener redundancia de discos)._
+        
+3. **Ubicación y Zona Horaria:** Configura tu país (Argentina), zona horaria (`America/Argentina/Mendoza` o `Buenos Aires`) y distribución de teclado.
+    
+4. **Contraseña y Correo:** Crea una contraseña robusta para el usuario `root` (anótala en tu gestor de contraseñas, no en GitHub público) y un correo para alertas del sistema.
+    
+5. **Configuración de Red (Management Network):**
+    
+    - **Hostname (FQDN):** Ponle un nombre profesional, por ejemplo: `pve-homelab.local` o `proxmox.casa.lan`.
+        
+    - **IP Address (CIDR):** Asigna una IP estática que esté dentro del rango de tu router, pero **fuera del rango DHCP** para evitar conflictos (por ejemplo, si tu router entrega IPs del `.100` al `.200`, asígnale `192.168.1.50/24` o `192.168.0.50/24` según tu red).
+        
+    - **Gateway y DNS Server:** Pon la IP de tu router (ej. `192.168.1.1`).
+        
+
+Al finalizar, retira el pendrive y el sistema reiniciará. Cuando veas la pantalla negra con la dirección `https://TU_IP:8006/`, ya podrás conectarte desde el navegador de cualquier PC de tu hogar.

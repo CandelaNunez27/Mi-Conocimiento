@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Preparación.md",
+                "file": "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Contexto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Preparación"
+              "title": "Contexto"
             }
           }
         ],
@@ -113,8 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "2c47654ff3f8d557",
@@ -245,8 +244,8 @@
   },
   "active": "d80f4df1016bfd42",
   "lastOpenFiles": [
-    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Contexto.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Preparación.md",
+    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Contexto.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Idea.md",
     "03 - Proyectos y Laboratorios/Proyecto App Finanzas/Idea.md",
     "Sin nombre",
