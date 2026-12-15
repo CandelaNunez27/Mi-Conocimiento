@@ -5,3 +5,8 @@
 5. Con unos alambres que se afilo la punta trataremos de sacar la tapa de goma negra haciendo palanca
 6. quitamos el circulo blanco, hay que encontrar donde tiene una abertura y con los alambres hacer palanca para quitarla
 7. una vez las piezas quitadas, limpiar todo con alcohol en un algodón 
+8. poner una gota de aceite de costurera para lubricar hueco
+9. Volver a colocar piezas con ayuda de los alambres, se recomienda colocar algodon abajo para que levante el ventilador
+10. volver a colocar tapa y etiqueta
+11. volver a colocar el ventilador en la fuente
+12. colocar tapa y terminar
