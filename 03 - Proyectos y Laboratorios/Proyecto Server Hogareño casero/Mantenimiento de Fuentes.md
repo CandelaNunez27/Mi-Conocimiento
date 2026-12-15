@@ -1,0 +1,7 @@
+1. Desarmar la fuente con los cuatro tornillos de abajo y quitar tapa
+2. Desatornillar ventilador y desconectarlo para quitarlo de la fuente
+3. Quitar polvo de la fuente y del ventilador con pincel / pañuelo microfibra
+4. En el ventilador quitaremos la etiqueta
+5. Con unos alambres que se afilo la punta trataremos de sacar la tapa de goma negra haciendo palanca
+6. quitamos el circulo blanco, hay que encontrar donde tiene una avertura y con los alambres hacer palanca para quitarla
+7. una vez las piezas fuera quitar el ven
