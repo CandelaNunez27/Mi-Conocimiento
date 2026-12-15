@@ -16,6 +16,6 @@ Hardware actual:
 2. Se limpio cooler de procesador que tenia polvo con pincel y pañuelo
 	
 3. Limpieza de fuente con su ventilador
-	a. se desarmo y quito polvo con pincel y pañuelo
+	a. se desarmo la fuente y quito polvo con pincel y pañuelo
 	b. se desarmo ventilador que hacia ruido para limpieza y lubricar con aceite de maquina de coser.
 	b.1. se quita 
