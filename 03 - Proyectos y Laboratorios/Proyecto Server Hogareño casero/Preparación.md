@@ -11,7 +11,9 @@
 ### Fase 2: Descarga y Creación del USB Booteable
 
 1. Descarga la ISO oficial de *Proxmox VE* (la última versión estable disponible en https://proxmox.com/en/downloads.
-2. Descarga *Rufus* (en Windows) o *BalenaEtcher* (en Windows/Linux/Mac).
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215024422.png)
+
+2. Descarga *Rufus* (en Windows) o *BalenaEtcher* (en Windows/Linux/Mac). O usar un pendrive con *Ventoy*
 3. Conecta un pendrive de al menos 4 GB y graba la ISO. _(Nota: Si usas Rufus en Windows, cuando te pregunte el modo de escritura, selecciona **Modo imagen DD** —es fundamental para que el instalador de Proxmox no dé error de montaje)._
 
 ### Fase 3: Instalación de Proxmox en el WD Blue de 1 TB
