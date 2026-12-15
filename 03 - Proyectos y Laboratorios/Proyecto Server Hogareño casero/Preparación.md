@@ -44,3 +44,32 @@ Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el 
         
 
 Al finalizar, retira el pendrive y el sistema reiniciará. Cuando veas la pantalla negra con la dirección `https://TU_IP:8006/`, ya podrás conectarte desde el navegador de cualquier PC de tu hogar.
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105740.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105839.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105849.png)
+
+Fase 4: Proxmox 100% funcional con actualizaciones gratuitas y sin errores
+
+**2.Desactivar el repositorio empresarial (Enterprise):**Panel izquierdo.
+
+En el árbol de la izquierda, haz clic en el nodo **`pve-homelab`** (debajo de _Centro de datos_). En el menú central que se despliega, ve a **Actualizaciones** > **Repositorios**. Selecciona la fila que dice `[https://enterprise.proxmox.com/debian/pve](https://enterprise.proxmox.com/debian/pve)` y haz clic en el botón **Deshabilitar** arriba. _(Si ves otro repositorio enterprise de Ceph, deshabilítalo también)_. _Verification:_ La columna _Habilitado_ de esos repositorios pasa a decir `No`.
+
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111106.png)
+
+
+
+
+**3.Agregar el repositorio gratuito (No-Subscription):**Misma pantalla de Repositorios.
+
+Haz clic en el botón **Agregar**, acepta el aviso que aparece, despliega la lista **Repositorio**, selecciona **No-Subscription** y haz clic en **Agregar**.
+
+_Verification:_ Aparece una nueva fila activa apuntando a `[http://download.proxmox.com/debian/pve](http://download.proxmox.com/debian/pve)` con el componente `pve-no-subscription`.
+
+**4.Actualizar el sistema:**Pestaña Actualizaciones.
+
+Vuelve a la sección **Actualizaciones** (justo arriba de _Repositorios_) y haz clic en el botón **Refrescar** (Refrescar índice de paquetes). Una vez que termine sin errores rojos, haz clic en **Actualizar** para instalar los últimos parches de seguridad.
+
+_Verification:_ La ventana de tareas muestra `TASK OK` en color neutro/verde sin errores de autenticación.
+
+_(Nota adicional para tu guía: El aviso amarillo de **"Inseguro"** en la barra de direcciones del navegador también es normal porque Proxmox genera un certificado SSL autofirmado localmente; como estás dentro de tu red privada en `192.168.1.50`, el tráfico sigue cifrado y es seguro)._
