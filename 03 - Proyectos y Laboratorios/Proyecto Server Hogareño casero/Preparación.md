@@ -37,6 +37,7 @@ Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el 
     - **Hostname (FQDN):** Ponle un nombre profesional, por ejemplo: `pve-homelab.local` o `proxmox.casa.lan`.
         
     - **IP Address (CIDR):** Asigna una IP estática que esté dentro del rango de tu router, pero **fuera del rango DHCP** para evitar conflictos (por ejemplo, si tu router entrega IPs del `.100` al `.200`, asígnale `192.168.1.50/24` o `192.168.0.50/24` según tu red).
+        mi router: 192.168.1.254 
         
     - **Gateway y DNS Server:** Pon la IP de tu router (ej. `192.168.1.1`).
         
