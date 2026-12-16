@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC.md",
+                "file": "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC AdGuard Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Primer Contenedor LXC"
+              "title": "Primer Contenedor LXC AdGuard Home"
             }
           }
         ],
@@ -259,21 +259,22 @@
   },
   "active": "6de6bc98f6b48d93",
   "lastOpenFiles": [
+    "04 - Otros/Imagenes/Pasted image 20261216004136.png",
+    "04 - Otros/Imagenes/Pasted image 20261216004023.png",
+    "04 - Otros/Imagenes/Pasted image 20261216003858.png",
+    "04 - Otros/Imagenes/Pasted image 20261216003730.png",
+    "04 - Otros/Imagenes/Pasted image 20261216003612.png",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/01 - Idea y análisis.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Mantenimiento de Fuentes.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Preparación.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/02 - Contexto.md",
-    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC.md",
+    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC AdGuard Home.md",
     "04 - Otros/Imagenes/Pasted image 20261215111847.png",
     "04 - Otros/Imagenes/Pasted image 20261215111800.png",
     "04 - Otros/Imagenes/Pasted image 20261215111515.png",
     "04 - Otros/Imagenes/Pasted image 20261215111445.png",
     "04 - Otros/Imagenes/Pasted image 20261215111401.png",
     "04 - Otros/Imagenes/Pasted image 20261215111335.png",
-    "04 - Otros/Imagenes/Pasted image 20261215111254.png",
-    "04 - Otros/Imagenes/Pasted image 20261215111106.png",
-    "04 - Otros/Imagenes/Pasted image 20261215110955.png",
-    "04 - Otros/Imagenes/Pasted image 20261215105849.png",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
     "03 - Proyectos y Laboratorios/Proyecto App Finanzas/Idea.md",
     "Sin nombre",
@@ -304,7 +305,6 @@
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-09-02 Día 39 Seguridad en Capas.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-08-19 Día 35 Encriptación y cumplimientos.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 4/Clases/2026-08-12 Día 33 Gestión de Identidades (IAM).md",
-    "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-10-02 Día 48.md",
     "1° Año/01 - Arquitectura de Computadoras/Sin título.canvas"
   ]
 }

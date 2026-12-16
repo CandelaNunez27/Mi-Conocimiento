@@ -1,0 +1,113 @@
+### Fase 1: Descargar la plantilla LXC de Debian en Proxmox
+
+1. Entra a la interfaz web de Proxmox https://192.168.1.50:8006
+
+2. En el menú lateral izquierdo, despliega tu nodo `pve-homelab` y haz clic en el almacenamiento `local`.
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216003612.png)
+
+3. En el panel central, selecciona *CT Templates (Plantillas de contenedores)* y luego haz clic en el botón *Templates (Plantillas)* arriba.
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216003730.png)
+
+4. En el buscador (arriba a la derecha de la ventana emergente), escribe `debian`.
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216003858.png)
+
+5. Selecciona la plantilla estándar más reciente disponible y haz clic en *Download (Descargar)*. Espera a que aparezca `TASK OK` en la ventana de progreso y ciérrala.
+   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216004023.png)
+![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216004136.png)
+
+
+### Fase 2: Crear el Contenedor LXC (CT)
+
+Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada pestaña con estos valores optimizados para tu hardware:
+
+1. **General:**
+    
+    - **CT ID:** `100` (es buena práctica numerar los servicios de infraestructura del `100` al `199`).
+        
+    - **Hostname:** `adguard-dns`
+        
+    - **Unprivileged container:** Déjalo **marcado** (regla básica de ciberseguridad: evita que el usuario `root` del contenedor tenga privilegios de `root` en tu servidor Proxmox).
+        
+    - **Password:** Crea una contraseña para el usuario `root` del contenedor.
+        
+2. **Template:**
+    
+    - **Storage:** `local`
+        
+    - **Template:** Selecciona la plantilla de Debian que acabas de descargar.
+        
+3. **Disks:**
+    
+    - **Storage:** `local-lvm`
+        
+    - **Disk size (GiB):** `4` (AdGuard Home ocupa menos de 100 MB; 4 GB sobran para el sistema y registros).
+        
+4. **CPU:**
+    
+    - **Cores:** `1` (un hilo de tu i5-7400 procesa miles de consultas DNS por segundo sin esfuerzo).
+        
+5. **Memory:**
+    
+    - **Memory (MiB):** `512`
+        
+    - **Swap (MiB):** `512`
+        
+6. **Network:** _(Paso crítico: un servidor DNS siempre debe tener IP fija)_
+    
+    - **Bridge:** `vmbr0`
+        
+    - **IPv4:** Selecciona **Static**.
+        
+    - **IPv4/CIDR:** `192.168.1.51/24` _(si tu Proxmox está en `192.168.1.50`, esta IP queda justo al lado y fuera del rango DHCP habitual; si tu red usa `192.168.0.x`, ajústalo acorde)_.
+        
+    - **Gateway (IPv4):** `192.168.1.1` (la IP de tu router).
+        
+7. **DNS:**
+    
+    - Déjalo por defecto (_use host settings_).
+        
+8. **Confirm:**
+    
+    - Revisa el resumen, marca la casilla **Start after created** (Iniciar después de crear) y haz clic en **Finish**.
+        
+
+_(Tip SysAdmin para Obsidian: Una vez creado, ve a `100 (adguard-dns) > Options > Start at boot`, haz doble clic y márcalo en **Yes**. Así, si reinicias Proxmox o vuelve la luz tras un corte, el DNS arrancará automáticamente)._
+
+### Fase 3: Actualizar Debian e instalar AdGuard Home
+
+1. En el menú izquierdo de Proxmox, haz clic sobre tu nuevo contenedor **`100 (adguard-dns)`** y luego en **Console**.
+    
+2. Inicia sesión escribiendo el usuario `root` y la contraseña que definiste en la Fase 2.
+    
+3. Ejecuta este comando para actualizar los paquetes base e instalar `curl` (necesario para descargar el instalador):
+    
+    Bash
+    
+    ```shell
+    apt update && apt upgrade -y && apt install curl -y
+    ```
+    
+4. Ejecuta el script oficial de instalación de AdGuard Home:
+    
+    Bash
+    
+    ```shell
+    curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v
+    ```
+    
+5. Al terminar, verás en la consola un mensaje indicando que el servicio está activo y escuchando en el puerto **`3000`** para la configuración inicial.
+    
+
+### Fase 4: Configuración inicial y Snapshot de seguridad
+
+1. Abre una nueva pestaña en tu navegador y entra a **`[http://192.168.1.51:3000](http://192.168.1.51:3000)`** (o la IP estática que le asignaste).
+    
+2. En el asistente web de bienvenida:
+    
+    - **Interfaz web de administración:** Déjala escuchando en todas las interfaces (`0.0.0.0`) y puerto **`80`** (así en el futuro entrarás simplemente poniendo `[http://192.168.1.51](http://192.168.1.51)`).
+        
+    - **Servidor DNS:** Déjalo escuchando en todas las interfaces (`0.0.0.0`) y puerto **`53`**.
+        
+    - **Usuario y contraseña:** Crea las credenciales para entrar al panel web de AdGuard Home y finaliza el asistente.
+        
+3. **Crea tu red de seguridad en Proxmox:** Vuelve a Proxmox, selecciona `100 (adguard-dns) > Snapshots > Take Snapshot`, ponle de nombre `instalacion-limpia` y guárdalo. Si más adelante tocas algo que no funciona, podrás volver a este punto exacto en 5 segundos.
