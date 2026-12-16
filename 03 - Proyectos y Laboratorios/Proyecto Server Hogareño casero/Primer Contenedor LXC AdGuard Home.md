@@ -89,26 +89,29 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
     apt update && apt upgrade -y && apt install curl -y
     ```
     
-    
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216012126.png)
 
-3. Ejecuta el script oficial de instalación de AdGuard Home:
-    
-    Bash
+4. Ejecuta el script oficial de instalación de AdGuard Home:
     
     ```shell
     curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v
     ```
     
-4. Al terminar, verás en la consola un mensaje indicando que el servicio está activo y escuchando en el puerto **`3000`** para la configuración inicial.
-    
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216012756.png)
+    Sale en consola un mensaje indicando que el servicio está activo y escuchando en el puerto `3000` para la configuración inicial.
+
 
 ### Fase 4: Configuración inicial y Snapshot de seguridad
 
-1. Abre una nueva pestaña en tu navegador y entra a **`[http://192.168.1.51:3000](http://192.168.1.51:3000)`** (o la IP estática que le asignaste).
+1. Abre una nueva pestaña en tu navegador y entra a `http://192.168.1.51:3000` .
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216013101.png)
     
+
 2. En el asistente web de bienvenida:
     
-    - **Interfaz web de administración:** Déjala escuchando en todas las interfaces (`0.0.0.0`) y puerto **`80`** (así en el futuro entrarás simplemente poniendo `[http://192.168.1.51](http://192.168.1.51)`).
+    - **Crear usuario y contraseña:** 
+    
+    - **Interfaz web de administración:** Déjala escuchando en todas las interfaces (`0.0.0.0`) y puerto `80` (así en el futuro entrarás simplemente poniendo `[http://192.168.1.51](http://192.168.1.51)`).
         
     - **Servidor DNS:** Déjalo escuchando en todas las interfaces (`0.0.0.0`) y puerto **`53`**.
         
