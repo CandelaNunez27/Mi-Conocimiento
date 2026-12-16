@@ -56,7 +56,7 @@ Al finalizar, sacar el pendrive y el sistema reiniciará. Cuando veas la pantall
 
 1. Desactivar el repositorio empresarial (Enterprise):
 
-	Hacemos clic en el nodo `pve-homelab` (debajo de _Centro de datos_). En el menú central que se despliega, ve a *Actualizaciones* > *Repositorios*. Selecciona la fila que dice `https://enterprise.proxmox.com/debian/pve)` y haz clic en el botón **Deshabilitar** arriba. _(Si ves otro repositorio enterprise de Ceph, deshabilítalo también)_. _Verification:_ La columna _Habilitado_ de esos repositorios pasa a decir `No`.
+	Hacemos clic en el nodo `pve-homelab` (debajo de _Centro de datos_). En el menú central que se despliega, ve a *Actualizaciones* > *Repositorios*. Selecciona la fila que dice `https://enterprise.proxmox.com/debian/pve` y la `https://enterprise.proxmox.xom/debian/ceph-tentacle` y haz clic en el botón *Deshabilitar* arriba. 
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111106.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111254.png)
@@ -65,22 +65,18 @@ Al finalizar, sacar el pendrive y el sistema reiniciará. Cuando veas la pantall
 
 
 
-**3.Agregar el repositorio gratuito (No-Subscription):**Misma pantalla de Repositorios.
+2. Agregar el repositorio gratuito (No-Subscription):.
 
-Haz clic en el botón **Agregar**, acepta el aviso que aparece, despliega la lista **Repositorio**, selecciona **No-Subscription** y haz clic en **Agregar**.
-
-_Verification:_ Aparece una nueva fila activa apuntando a `[http://download.proxmox.com/debian/pve](http://download.proxmox.com/debian/pve)` con el componente `pve-no-subscription`.
+	Misma pantalla de Repositorios haz clic en el botón *Agregar*, acepta el aviso que aparece, despliega la lista *Repositorio*, selecciona *No-Subscription* y haz clic en *Agregar*. Aparece una nueva fila activa apuntando a `http://download.proxmox.com/debian/pve` con el componente `pve-no-subscription`.
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111445.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111515.png)
 
-**4.Actualizar el sistema:**Pestaña Actualizaciones.
-
-Vuelve a la sección **Actualizaciones** (justo arriba de _Repositorios_) y haz clic en el botón **Refrescar** (Refrescar índice de paquetes). Una vez que termine sin errores rojos, haz clic en **Actualizar** para instalar los últimos parches de seguridad.
-
-_Verification:_ La ventana de tareas muestra `TASK OK` en color neutro/verde sin errores de autenticación.
-
-_(Nota adicional para tu guía: El aviso amarillo de **"Inseguro"** en la barra de direcciones del navegador también es normal porque Proxmox genera un certificado SSL autofirmado localmente; como estás dentro de tu red privada en `192.168.1.50`, el tráfico sigue cifrado y es seguro)._
+3. Actualizar el sistema:
+	
+	Vuelve a la sección *Actualizaciones* (justo arriba de _Repositorios_) y haz clic en el botón *Refrescar* (Refrescar índice de paquetes). Una vez que termine sin errores rojos, haz clic en *Actualizar* para instalar los últimos parches de seguridad. La ventana de tareas muestra `TASK OK` sin errores de autenticación.
+	
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111800.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111847.png)
+
