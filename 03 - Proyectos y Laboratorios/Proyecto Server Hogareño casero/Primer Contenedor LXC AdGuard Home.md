@@ -32,60 +32,66 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
     
     - **Storage:** `local`
     - **Template:** Selecciona la plantilla de Debian que acabas de descargar.
-        
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010246.png)
 
 3. **Disks:**
     
     - **Storage:** `local-lvm`
-        
     - **Disk size (GiB):** `4` (AdGuard Home ocupa menos de 100 MB; 4 GB sobran para el sistema y registros).
-        
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010352.png)
+
+
 4. **CPU:**
     
     - **Cores:** `1` (un hilo de tu i5-7400 procesa miles de consultas DNS por segundo sin esfuerzo).
-        
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010529.png)
+
 5. **Memory:**
     
     - **Memory (MiB):** `512`
-        
     - **Swap (MiB):** `512`
-        
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010604.png)
+
 6. **Network:** _(Paso crítico: un servidor DNS siempre debe tener IP fija)_
     
     - **Bridge:** `vmbr0`
-        
-    - **IPv4:** Selecciona **Static**.
-        
-    - **IPv4/CIDR:** `192.168.1.51/24` _(si tu Proxmox está en `192.168.1.50`, esta IP queda justo al lado y fuera del rango DHCP habitual; si tu red usa `192.168.0.x`, ajústalo acorde)_.
-        
-    - **Gateway (IPv4):** `192.168.1.1` (la IP de tu router).
-        
+    - **IPv4:** Selecciona *Static*.
+    - **IPv4/CIDR:** `192.168.1.51/24` 
+    - **Gateway (IPv4):** `192.168.1.254` .
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010939.png)
+
 7. **DNS:**
     
     - Déjalo por defecto (_use host settings_).
-        
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010958.png)
+
 8. **Confirm:**
     
-    - Revisa el resumen, marca la casilla **Start after created** (Iniciar después de crear) y haz clic en **Finish**.
-        
+    - Revisa el resumen, marca la casilla *Start after created* (Iniciar después de crear) y haz clic en *Finish (Finalizar)*.
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011110.png)
 
-_(Tip SysAdmin para Obsidian: Una vez creado, ve a `100 (adguard-dns) > Options > Start at boot`, haz doble clic y márcalo en **Yes**. Así, si reinicias Proxmox o vuelve la luz tras un corte, el DNS arrancará automáticamente)._
+8. Una vez creado, ve a `100 (adguard-dns) > Options (opciones) > Start at boot (iniciar en el arranque)`, haz doble clic y márcalo en *Yes (Sí)*. Así, si reinicias Proxmox o vuelve la luz tras un corte, el DNS arrancará automáticamente).
+	![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011244.png)
+	![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011302.png)
+	![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011453.png)
 
 ### Fase 3: Actualizar Debian e instalar AdGuard Home
 
-1. En el menú izquierdo de Proxmox, haz clic sobre tu nuevo contenedor **`100 (adguard-dns)`** y luego en **Console**.
-    
+1. En el menú izquierdo de Proxmox, haz clic sobre tu nuevo contenedor `100 (adguard-dns)` y luego en *Console*.
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011605.png)
+
 2. Inicia sesión escribiendo el usuario `root` y la contraseña que definiste en la Fase 2.
-    
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216011709.png)
+
 3. Ejecuta este comando para actualizar los paquetes base e instalar `curl` (necesario para descargar el instalador):
-    
-    Bash
     
     ```shell
     apt update && apt upgrade -y && apt install curl -y
     ```
     
-4. Ejecuta el script oficial de instalación de AdGuard Home:
+    
+
+3. Ejecuta el script oficial de instalación de AdGuard Home:
     
     Bash
     
@@ -93,7 +99,7 @@ _(Tip SysAdmin para Obsidian: Una vez creado, ve a `100 (adguard-dns) > Options 
     curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v
     ```
     
-5. Al terminar, verás en la consola un mensaje indicando que el servicio está activo y escuchando en el puerto **`3000`** para la configuración inicial.
+4. Al terminar, verás en la consola un mensaje indicando que el servicio está activo y escuchando en el puerto **`3000`** para la configuración inicial.
     
 
 ### Fase 4: Configuración inicial y Snapshot de seguridad
