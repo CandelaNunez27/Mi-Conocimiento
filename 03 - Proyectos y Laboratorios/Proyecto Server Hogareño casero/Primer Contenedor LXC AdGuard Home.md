@@ -124,7 +124,39 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
 	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014455.png)
 	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014645.png)
 	   
-	   
-	   
-	   
-2. **Crea tu red de seguridad en Proxmox:** Vuelve a Proxmox, selecciona `100 (adguard-dns) > Snapshots > Take Snapshot`, ponle de nombre `instalacion-limpia` y guárdalo. Si más adelante tocas algo que no funciona, podrás volver a este punto exacto en 5 segundos.
+   
+2. **Crea tu red de seguridad en Proxmox:** Vuelve a Proxmox, selecciona `100 (adguard-dns) > Snapshots > Take Snapshot (Tomar un Snapshot)`, ponle de nombre `instalacion-limpia` y guárdalo. Si más adelante tocas algo que no funciona, podrás volver a este punto exacto en 5 segundos.
+	
+	![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216015121.png)
+	![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216015154.png)
+
+
+
+### Fase 5: Primera prueba solo en mi PC
+
+1. Volver a AdGuard Home ( http://192.168.1.51 ) ve al menú superior *Configuración* > *Configuración DNS*.
+    
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216015930.png)
+    
+    - En el cuadro *Direcciones del servidor > Servidores DNS upstream*, borra lo que viene por defecto y pega estas dos direcciones cifradas (Cloudflare y Quad9):
+        
+        ```
+        https://dns.cloudflare.com/dns-query
+        https://dns.quad9.net/dns-query
+        ```
+        
+    - Baja un poco y haz clic en *Probar upstreams* y luego en *Aplicar*.
+        
+    - _Verificación:_ Aparecerá un cartel verde indicando _"Los servidores DNS especificados funcionan correctamente"_.
+      
+
+
+1. **Prueba el bloqueo solo en tu PC (sin afectar el resto de la casa):**
+    
+    - Abre la configuración de red de tu computadora (en Windows: _Configuración > Red e Internet > Ethernet/Wi-Fi > Asignación de servidor DNS > Editar > Manual > IPv4_).
+        
+    - Coloca como **DNS preferido:** `192.168.1.51` y como **DNS alternativo:** `1.1.1.1` (para que sigas teniendo internet si apagas el servidor). Guarda los cambios.
+        
+        image_9fe6a3.png
+        
+    - _Verificación:_ Abre una página con mucha publicidad (como un diario digital o un test de bloqueo DNS) y recarga el panel de AdGuard Home; verás cómo empiezan a subir los contadores de **Consultas DNS** y **Bloqueado por filtros**.
