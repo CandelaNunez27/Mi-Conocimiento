@@ -1,1 +1,0 @@
-objetivo para crear un servidor casero orientado a tu desarrollo profesional y a servicios útiles para el hogar. Nos enfocaremos en aprovechar tu hardware (i5 7.ª gen, 12 GB de RAM y almacenamiento) priorizando la seguridad de tus datos, especialmente por el disco con sectores reasignados.
