@@ -23,19 +23,17 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
 1. **General:**
     
     - **CT ID:** `100` (es buena práctica numerar los servicios de infraestructura del `100` al `199`).
-        
     - **Hostname:** `adguard-dns`
-        
-    - **Unprivileged container:** Déjalo **marcado** (regla básica de ciberseguridad: evita que el usuario `root` del contenedor tenga privilegios de `root` en tu servidor Proxmox).
-        
+    - **Unprivileged container:** Déjalo marcado (regla básica de ciberseguridad: evita que el usuario `root` del contenedor tenga privilegios de `root` en tu servidor Proxmox).
     - **Password:** Crea una contraseña para el usuario `root` del contenedor.
-        
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216010205.png)
+
 2. **Template:**
     
     - **Storage:** `local`
-        
     - **Template:** Selecciona la plantilla de Debian que acabas de descargar.
         
+
 3. **Disks:**
     
     - **Storage:** `local-lvm`
