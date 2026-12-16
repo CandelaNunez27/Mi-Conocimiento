@@ -204,3 +204,16 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
 		
 	- _Verificación:_ Abre una página con mucha publicidad (como un diario digital o un test de bloqueo DNS) y recarga el panel de AdGuard Home; verás cómo empiezan a subir los contadores de *Consultas DNS* y *Bloqueado por filtros*.
 	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216022112.png)
+	  
+	  Test sin bloqueador de navegador, AdGuard Home a nivel de red (DNS):
+	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216023329.png)
+	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216023434.png)
+	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216023451.png)
+	  
+	  Con bloqueador de navegador complementando, Brave rutas internas, código HTML/JavaScript dentro de una web:
+	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216023547.png)
+
+### Fase 6: Segunda prueba solo en mi PC
+
+1. Lista más restrictivas:
+2. 
