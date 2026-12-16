@@ -138,25 +138,69 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
     
     ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216015930.png)
     
-    - En el cuadro *Direcciones del servidor > Servidores DNS upstream*, borra lo que viene por defecto y pega estas dos direcciones cifradas (Cloudflare y Quad9):
+    - En el cuadro *Direcciones del servidor*, borra lo que viene por defecto y pega estas dos direcciones cifradas (Cloudflare y Quad9):
         
         ```
         https://dns.cloudflare.com/dns-query
         https://dns.quad9.net/dns-query
         ```
         
-    - Baja un poco y haz clic en *Probar upstreams* y luego en *Aplicar*.
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216020323.png)
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216020342.png)
         
-    - _Verificación:_ Aparecerá un cartel verde indicando _"Los servidores DNS especificados funcionan correctamente"_.
+    - Baja un poco y haz clic en *Probar upstreams*. Aparecerá un cartel verde indicando que los servidores DNS especificados funcionan correctamente.
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216020402.png)
+        ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216020415.png)
+        
+    
       
 
 
-1. **Prueba el bloqueo solo en tu PC (sin afectar el resto de la casa):**
+2. **Prueba el bloqueo solo en tu PC (sin afectar el resto de la casa):**
     
-    - Abre la configuración de red de tu computadora (en Windows: _Configuración > Red e Internet > Ethernet/Wi-Fi > Asignación de servidor DNS > Editar > Manual > IPv4_).
-        
-    - Coloca como **DNS preferido:** `192.168.1.51` y como **DNS alternativo:** `1.1.1.1` (para que sigas teniendo internet si apagas el servidor). Guarda los cambios.
-        
-        image_9fe6a3.png
-        
-    - _Verificación:_ Abre una página con mucha publicidad (como un diario digital o un test de bloqueo DNS) y recarga el panel de AdGuard Home; verás cómo empiezan a subir los contadores de **Consultas DNS** y **Bloqueado por filtros**.
+    * Identificar el nombre de tu conexión de red en CachyOS:
+		
+		```shell
+		nmcli connection show
+		```
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216020948.png)
+		
+	
+	* Asignar los servidores DNS (Primario y Respaldo):
+		
+		Reemplaza `"NOMBRE_CONEXION"` por el nombre que obtuviste en el paso anterior (manteniendo las comillas) y ejecuta
+		
+		```shell
+		nmcli connection modify "Conexión cableada 1" ipv4.dns "192.168.1.51 1.1.1.1"
+		```
+		
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021203.png)
+		
+	
+	* Ignorar el DNS automático del router (DHCP):
+		
+		Para evitar que tu router sobrescriba tu configuración con los DNS de tu proveedor de internet, ejecuta
+		
+		```shell
+		nmcli connection modify "NOMBRE_CONEXION" ipv4.ignore-auto-dns yes
+		```
+		
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021345.png)
+	
+	* Aplicar los cambios reiniciando la interfaz:
+		
+		Recarga el perfil de red para activar el nuevo DNS inmediatamente
+		
+		```shell
+		nmcli connection up "NOMBRE_CONEXION"
+		```
+		
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021544.png)
+		
+		
+	- Luego ejecuta `resolvectl status` o `cat /etc/resolv.conf` para comprobar que `192.168.1.51` figura como servidor DNS activo.
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021651.png)
+		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021632.png)
+		
+	- _Verificación:_ Abre una página con mucha publicidad (como un diario digital o un test de bloqueo DNS) y recarga el panel de AdGuard Home; verás cómo empiezan a subir los contadores de *Consultas DNS* y *Bloqueado por filtros*.
+	  
