@@ -109,12 +109,22 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
 
 2. En el asistente web de bienvenida:
     
-    - **Crear usuario y contraseña:** 
+    - **Crear usuario y contraseña:** `ad-home` y contraseña 
+      ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216013809.png)
     
     - **Interfaz web de administración:** Déjala escuchando en todas las interfaces (`0.0.0.0`) y puerto `80` (así en el futuro entrarás simplemente poniendo `[http://192.168.1.51](http://192.168.1.51)`).
-        
-    - **Servidor DNS:** Déjalo escuchando en todas las interfaces (`0.0.0.0`) y puerto **`53`**.
-        
-    - **Usuario y contraseña:** Crea las credenciales para entrar al panel web de AdGuard Home y finaliza el asistente.
-        
-3. **Crea tu red de seguridad en Proxmox:** Vuelve a Proxmox, selecciona `100 (adguard-dns) > Snapshots > Take Snapshot`, ponle de nombre `instalacion-limpia` y guárdalo. Si más adelante tocas algo que no funciona, podrás volver a este punto exacto en 5 segundos.
+    ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216013927.png)
+    
+	- **Servidor DNS:** Déjalo escuchando en todas las interfaces (`0.0.0.0`) y puerto `53`.
+	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014113.png)
+	   
+	-  Le damos *siguiente* > *abrir el panel de control* > *iniciar secion* > 
+	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014314.png)
+	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014407.png)
+	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014455.png)
+	   ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216014645.png)
+	   
+	   
+	   
+	   
+2. **Crea tu red de seguridad en Proxmox:** Vuelve a Proxmox, selecciona `100 (adguard-dns) > Snapshots > Take Snapshot`, ponle de nombre `instalacion-limpia` y guárdalo. Si más adelante tocas algo que no funciona, podrás volver a este punto exacto en 5 segundos.
