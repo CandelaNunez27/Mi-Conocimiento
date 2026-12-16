@@ -203,4 +203,4 @@ Con la plantilla descargada, haz clic en el botón *Create CT* y completa cada p
 		![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216021632.png)
 		
 	- _Verificación:_ Abre una página con mucha publicidad (como un diario digital o un test de bloqueo DNS) y recarga el panel de AdGuard Home; verás cómo empiezan a subir los contadores de *Consultas DNS* y *Bloqueado por filtros*.
-	  
+	  ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261216022112.png)
