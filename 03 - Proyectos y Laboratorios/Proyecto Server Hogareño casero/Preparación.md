@@ -8,6 +8,7 @@
     - **Modo de arranque:** Ve a `Settings` > `Boot` y asegúrate de que esté en *UEFI* (no Legacy).
     - **Recuperación ante cortes de luz:** Ve a `Settings` > `Advanced` > `Power Management Setup` y cambia *Restore after AC Power Loss_* a *Power On* (así, si se corta la luz en tu casa, el servidor vuelve a encenderse solo cuando regresa).
 
+
 ### Fase 2: Descarga y Creación del USB Booteable
 
 1. Descarga la ISO oficial de *Proxmox VE* (la última versión estable disponible en https://proxmox.com/en/downloads.
@@ -18,15 +19,15 @@
 
 ### Fase 3: Instalación de Proxmox en el WD Blue de 1 TB
 
-Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el menú de arranque de MSI y elegir el USB.
+Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el menú de arranque de MSI y elegir el USB o hacerlo desde la BIOS
 
-1. Selecciona **Install Proxmox VE (Graphical)**.
+1. Selecciona *Install Proxmox VE (Graphical)*.
     
-2. **Target Harddisk (Paso crítico):**
+2. **Target Harddisk**:
     
-    - Selecciona tu **WD Blue de 1 TB** (`WDC WD10EZEX...`).
+    - Selecciona tu *WD Blue de 1 TB* (`WDC WD10EZEX...`).
         
-    - Haz clic en **Options** (al lado del selector de disco). Como tienes un solo disco y 12 GB de RAM, asegúrate de que el sistema de archivos sea **ext4** (LVM). _(No elijas ZFS aquí, ya que ZFS consumiría demasiada RAM sin tener redundancia de discos)._
+    - Haz clic en *Options* (al lado del selector de disco). Como tienes un solo disco y 12 GB de RAM, asegúrate de que el sistema de archivos sea *ext4* (LVM). _(No elijas ZFS aquí, ya que ZFS consumiría demasiada RAM sin tener redundancia de discos)._
         
 3. **Ubicación y Zona Horaria:** Configura tu país (Argentina), zona horaria (`America/Argentina/Mendoza` o `Buenos Aires`) y distribución de teclado.
     
@@ -34,26 +35,28 @@ Conecta el pendrive al servidor, enciéndelo y presiona **`F11`** para abrir el 
     
 5. **Configuración de Red (Management Network):**
     
-    - **Hostname (FQDN):** Ponle un nombre profesional, por ejemplo: `pve-homelab.local` o `proxmox.casa.lan`.
+    - *Hostname (FQDN):* Ponle un nombre: `pve-homelab.nunez` .
         
-    - **IP Address (CIDR):** Asigna una IP estática que esté dentro del rango de tu router, pero **fuera del rango DHCP** para evitar conflictos (por ejemplo, si tu router entrega IPs del `.100` al `.200`, asígnale `192.168.1.50/24` o `192.168.0.50/24` según tu red).
+    - *IP Address (CIDR):* Asigna una IP estática que esté dentro del rango del router, pero *fuera del rango DHCP* para evitar conflictos. Entrar al router y revisar configuración
         mi router: 192.168.1.254 
+        Rango de DHCP: 1.100 - 1.200
         ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215034728.png)
-        Proxmox: 192.168.1.50/24
-    - **Gateway y DNS Server:** Pon la IP de tu router (ej. `192.168.1.1`).
+        Proxmox: `192.168.1.50/24`
+        
+    - *Gateway y DNS Server:* Pon la IP de tu router (`192.168.1.254`).
         
 
-Al finalizar, retira el pendrive y el sistema reiniciará. Cuando veas la pantalla negra con la dirección `https://TU_IP:8006/`, ya podrás conectarte desde el navegador de cualquier PC de tu hogar.
+Al finalizar, sacar el pendrive y el sistema reiniciará. Cuando veas la pantalla negra con la dirección `https://192.168.1.50:8006/`, ya podrás conectarse desde el navegador de cualquier PC del hogar.
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105740.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105839.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215105849.png)
 
-Fase 4: Proxmox 100% funcional con actualizaciones gratuitas y sin errores
+### Fase 4: Proxmox 100% funcional con actualizaciones gratuitas y sin errores
 
-**2.Desactivar el repositorio empresarial (Enterprise):**Panel izquierdo.
+1. Desactivar el repositorio empresarial (Enterprise):
 
-En el árbol de la izquierda, haz clic en el nodo **`pve-homelab`** (debajo de _Centro de datos_). En el menú central que se despliega, ve a **Actualizaciones** > **Repositorios**. Selecciona la fila que dice `[https://enterprise.proxmox.com/debian/pve](https://enterprise.proxmox.com/debian/pve)` y haz clic en el botón **Deshabilitar** arriba. _(Si ves otro repositorio enterprise de Ceph, deshabilítalo también)_. _Verification:_ La columna _Habilitado_ de esos repositorios pasa a decir `No`.
+	Hacemos clic en el nodo `pve-homelab` (debajo de _Centro de datos_). En el menú central que se despliega, ve a *Actualizaciones* > *Repositorios*. Selecciona la fila que dice `https://enterprise.proxmox.com/debian/pve)` y haz clic en el botón **Deshabilitar** arriba. _(Si ves otro repositorio enterprise de Ceph, deshabilítalo también)_. _Verification:_ La columna _Habilitado_ de esos repositorios pasa a decir `No`.
 
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111106.png)
 ![](../../04%20-%20Otros/Imagenes/Pasted%20image%2020261215111254.png)
