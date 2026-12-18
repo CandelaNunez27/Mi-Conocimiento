@@ -74,9 +74,52 @@
 	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218010103.png)
 	 
 	 `aws organizations list-policies --filter SERVICE_CONTROL_POLICY --query "Policies[?Name=='SCP-Obligar-CentroDeCostos'].Id" --output text` pero ahora lo guardamos en una variable con `POLICY_ID=$(aws organizations list-policies --filter SERVICE_CONTROL_POLICY --query "Policies[?Name=='SCP-Obligar-CentroDeCostos'].Id" --output text)`
-	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218010228.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218010406.png)
+	 
+	 Guardamos en una variable ACCOUNT_ID
+	 `ACCOUNT_ID=$(aws sts get-caller-identity --query "Account" --output text)`, `echo "ACCOUNT_ID=$ACCOUNT_ID"` y  `echo "POLICY_ID=$POLICY_ID"`
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218010827.png)
+	 
+	 Attach policy con 
+	 ```
+	 aws organizations attach-policy \
+	--policy-id $POLICY_ID \
+	--target-id $ACCOUNT_ID
+	 
+	 ```
+	 
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218010851.png)
+	 
+	 ```
+	 aws iam create-policy \
+        --policy-name DenyEC2WithoutCostCenter \
+        --policy-document file://scp_politica_tags.json
+	 ```
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011154.png)
+	 
+	 Ahora para el caso del usuario admin se le afjunte tambien la polititca. Veamos el usuario que tenemos con `USER_NAME=$(aws sts get-caller-identity --query "Arn" --output text | cut -d'/' -f2) `, `echo $USER_NAME`
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011324.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011333.png)
+	 
+	 Le adjuntamos la politica tambien al usuario 
+	 ```
+	 aws iam attach-user-policy \
+--user-name $USER_NAME \
+--policy-arn arn:aws:iam::$(aws sts get-caller-identity --query "Account" --output text):policy/DenyEC2WithoutCostCenter
+	 
+	 ```
+	 
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011644.png)
+	 
+	 Verificamos en aws > iam > iam user > Buscamos el nombre de nuestro usuario admin > permisos > DenyEC2
 	 
 	 
+	 
+	 
+	 
+
+
+
 
 ---
 # Guía del Profesor
