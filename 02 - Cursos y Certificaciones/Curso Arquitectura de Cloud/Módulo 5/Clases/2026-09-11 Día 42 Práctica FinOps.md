@@ -104,21 +104,29 @@
 	 Le adjuntamos la politica tambien al usuario 
 	 ```
 	 aws iam attach-user-policy \
---user-name $USER_NAME \
---policy-arn arn:aws:iam::$(aws sts get-caller-identity --query "Account" --output text):policy/DenyEC2WithoutCostCenter
+	--user-name $USER_NAME \
+	--policy-arn arn:aws:iam::$(aws sts get-caller-identity --query "Account" --output text):policy/DenyEC2WithoutCostCenter
 	 
 	 ```
 	 
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011644.png)
 	 
-	 Verificamos en aws > iam > iam user > Buscamos el nombre de nuestro usuario admin > permisos > DenyEC2
+	 Verificamos en aws > iam > iam user > Buscamos el nombre de nuestro usuario admin > permisos > DenyEC2WithoutCostCenter
 	 
-	 
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011909.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218011947.png)
 	 
 	 
 	 
 
-
+1. Infraestructura terraform
+	Tenemos el archivo infraestructura.tf que tiene: provide aws y region, data aws_ami con amazon linux, que sea 2023 x86_64. Luego instancia de desarrollo con los recurso de aws_instance ec2_desarrollo instancia t3.mocro. y una instancia de producción resource aws_instance ec2_produccion instancia t3.micro. Para la primera prueba se comenta partes del código
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012757.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012806.png)
+	
+	
+	
+	
 
 
 ---
