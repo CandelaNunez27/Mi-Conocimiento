@@ -49,8 +49,7 @@
               "title": "Primer Contenedor LXC AdGuard Home"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -257,8 +256,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6de6bc98f6b48d93",
+  "active": "a465d003b86801f6",
   "lastOpenFiles": [
+    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC AdGuard Home.md",
     "04 - Otros/Imagenes/Pasted image 20261216023547.png",
     "04 - Otros/Imagenes/Pasted image 20261216023451.png",
     "04 - Otros/Imagenes/Pasted image 20261216023434.png",
@@ -269,12 +269,10 @@
     "04 - Otros/Imagenes/Pasted image 20261216021544.png",
     "04 - Otros/Imagenes/Pasted image 20261216021345.png",
     "04 - Otros/Imagenes/Pasted image 20261216021203.png",
-    "04 - Otros/Imagenes/Pasted image 20261216020948.png",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/01 - Idea y análisis.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Mantenimiento de Fuentes.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Preparación.md",
     "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/02 - Contexto.md",
-    "03 - Proyectos y Laboratorios/Proyecto Server Hogareño casero/Primer Contenedor LXC AdGuard Home.md",
     "02 - Cursos y Certificaciones/Curso Arquitectura de Cloud/Módulo 5/Clases/2026-09-11 Día 42 Práctica FinOps.md",
     "03 - Proyectos y Laboratorios/Proyecto App Finanzas/Idea.md",
     "Sin nombre",
