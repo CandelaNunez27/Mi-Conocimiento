@@ -124,8 +124,25 @@
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012757.png)
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012806.png)
 	
+	Arrancamos con el primer comando de terraform `terraform init`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218015358.png)
 	
+	Segundo comando de terraform `terraform plan`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218015543.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218015604.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218015620.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218015634.png)
 	
+	Ahora si, `terraform apply -auto-approve` aunque da error por nuestra politica deny
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020034.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020043.png)
+	 
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020114.png)
+	 
+	 
+	 Ahora ejecutamos sacando los comentarios del código, que deberia de volver a fallar por el deny
+	 `terraform apply -auto-approve`
+	 
 	
 
 
