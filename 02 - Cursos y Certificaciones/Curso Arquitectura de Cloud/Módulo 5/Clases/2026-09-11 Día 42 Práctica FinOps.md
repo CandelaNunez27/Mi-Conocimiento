@@ -119,7 +119,7 @@
 	 
 	 
 
-1. Infraestructura terraform
+2. Infraestructura terraform
 	Tenemos el archivo infraestructura.tf que tiene: provide aws y region, data aws_ami con amazon linux, que sea 2023 x86_64. Luego instancia de desarrollo con los recurso de aws_instance ec2_desarrollo instancia t3.mocro. y una instancia de producción resource aws_instance ec2_produccion instancia t3.micro. Para la primera prueba se comenta partes del código
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012757.png)
 	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218012806.png)
@@ -140,11 +140,35 @@
 	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020114.png)
 	 
 	 
-	 Ahora ejecutamos sacando los comentarios del código, que deberia de volver a fallar por el deny
+	 Ahora ejecutamos sacando los comentarios del código menos centrodecostos. deberia de volver a fallar por el deny
 	 `terraform apply -auto-approve`
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020547.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020629.png)
+	 ![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020650.png)
 	 
+	 
+	Finalmente si ejecutamos con todo descomentado `terraform apply -auto-approve`
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020717.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020856.png)
+	
+	Verificamos en aws > ec2 > instancias 
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218020950.png)
+	
+	No tienen nombre pero nos vamos a tag para ver que salga lo que le pusimos en el código
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218021044.png)
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218021129.png)
+	
 	
 
+3. Lambda para optimizar costos
+	Tenemos el archivo lambda_finops_segura.py  que tiene: import boto3, funcion lambda_handler con ec2, filtra las instancias que estan en runing y creamos una lista para colocar instancias en stop con for que evalua el tag evalue el horario que tiene que trabajar.
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218021549.png)
+	
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218021726.png)
+	
+	Volvemos a aws y vemos que esta detenida
+	![](../../../../04%20-%20Otros/Imagenes/Pasted%20image%2020261218021808.png)
+	
 
 ---
 # Guía del Profesor
